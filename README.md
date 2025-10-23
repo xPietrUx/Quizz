@@ -16,7 +16,9 @@ This solution contains the application for creating quizzes. You can define ques
 
 -   **Author:** [Piotr](https://github.com/xPietrUx)
 
-![](./docs/images/creator.png)
+<div align="center">
+<img src="./docs/images/creator.png" />
+</div>
 
 ### 👩‍🎓 Quiz Solver (`quiz_solver`)
 
@@ -24,7 +26,9 @@ This solution contains the application for opening and solving the quizzes creat
 
 -   **Author:** [Martyna](https://github.com/mszandala)
 
-![](./docs/images/solver.png)
+<div align="center">
+<img src="./docs/images/solver.png" />
+</div>
 
 ## 🔐 A Note on Security
 
